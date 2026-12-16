@@ -1,0 +1,56 @@
+{
+  "files": {
+    "README_chapter5_experiments.md": {
+      "bytes": 7125,
+      "sha256": "316e154aa9d75bf278afd07e7e1005de7c1d6b577126bac5cb28725e36b26444"
+    },
+    "da_baselines.py": {
+      "bytes": 19643,
+      "sha256": "cd65a57b76e28d95a898fc87b40404254bd8f22a64a2f722dcc695c2c5493fd7"
+    },
+    "plot_confusion_compare.py": {
+      "bytes": 9474,
+      "sha256": "6a85a2a4ebb42e05883d54cf84eee586d95e0c96695dfc2aca043e33d670db5e"
+    },
+    "plot_snr_compare.py": {
+      "bytes": 4572,
+      "sha256": "6a62e49e4aec077e34e694b44e6189761e3adc3ce07038cde2614c1a65eb690b"
+    },
+    "plot_tsne_compare.py": {
+      "bytes": 17112,
+      "sha256": "6f4abf645a63653417ca8a170e99f522f9064b18623abbec1d9f500f753e47b5"
+    },
+    "run_ablation.py": {
+      "bytes": 22653,
+      "sha256": "706b167ba0d0f9bb6bbfc96582dec87fb0f4753aaed88bf954a8097866c40624"
+    },
+    "run_compare.py": {
+      "bytes": 24592,
+      "sha256": "84a4445d5ab385407a20dcaeaa2870267d594d07c6a3d1a120da388de15b35b6"
+    },
+    "train_sgc2pda.py": {
+      "bytes": 48069,
+      "sha256": "4b2822335517ee79aca12545329834a033fb4f9b2ef3493c7bf3cdc4ffaabff3"
+    },
+    "train_sr_c2pda_merged.py": {
+      "bytes": 91230,
+      "sha256": "18d73e4bef3f3ba8d390f0d27bf51e941141f9b30095ee073c49b2537ca4be58"
+    },
+    "viz_metrics.py": {
+      "bytes": 16193,
+      "sha256": "a0b61a79860a4b164af06a88e779f35b46b4af4572d46b21cc6524b3c3eba96b"
+    }
+  },
+  "syntax_check": {
+    "da_baselines.py": "OK",
+    "plot_confusion_compare.py": "OK",
+    "plot_snr_compare.py": "OK",
+    "plot_tsne_compare.py": "OK",
+    "run_ablation.py": "OK",
+    "run_compare.py": "OK",
+    "train_sgc2pda.py": "OK",
+    "train_sr_c2pda_merged.py": "OK",
+    "viz_metrics.py": "OK"
+  },
+  "note": "cd_utils.py, model definitions, datasets, and pretrained weights remain project dependencies."
+}
