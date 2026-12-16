@@ -1,4 +1,6 @@
-# 第 5 章实验代码（跨域调制识别 SR-PDA）
+# SR-PDA
+
+## 第 5 章实验代码（跨域调制识别 SR-PDA）
 
 对应论文第 5 章 5.3–5.7 节。绘图风格与参数复用 `viz_metrics.py`，JSON 口径对齐
 `baseline_dualncfa.py` / `train_sr_c2pda_merged.py`。所有对比方法均在**同一
